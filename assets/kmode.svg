@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="384" viewBox="0 0 1280 384" role="img" aria-labelledby="title">
+  <title id="title">Kmode — A skill for Codex Desktop</title>
+  <defs>
+    <radialGradient id="light" cx=".75" cy=".52" r=".49" gradientTransform="matrix(1 0 0 2 0 -.52)">
+      <stop stop-color="#193c66"/><stop offset=".58" stop-color="#101d32"/><stop offset="1" stop-color="#0a101b"/>
+    </radialGradient>
+    <linearGradient id="glass" x1=".25" y1="0" x2=".78" y2="1">
+      <stop stop-color="#f5fff8"/><stop offset=".37" stop-color="#a5ffe0"/><stop offset=".74" stop-color="#4eead3"/><stop offset="1" stop-color="#57baff"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="1" x2=".95" y2=".3">
+      <stop stop-color="#6385ff"/><stop offset=".47" stop-color="#49bfff"/><stop offset="1" stop-color="#5cfcca"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.2" fill="#90bbf4" opacity=".32"/>
+    </pattern>
+    <path id="k" d="M0 0H62V99L148 0H226L127 111L230 238H150L85 156L62 182V238H0Z"/>
+    <path id="plus" d="M-7 0H7M0-7V7" stroke="#abc5d8" stroke-width="1.5"/>
+  </defs>
+  <rect width="1280" height="384" rx="22" fill="url(#light)"/>
+  <path d="M648 0H1258Q1280 0 1280 22V362Q1280 384 1258 384H648Z" fill="url(#dots)"/>
+  <g fill="none" stroke="#9dcaf8" stroke-opacity=".17">
+    <path d="M648 141L1280 5M648 379L1280 243M764 0L1280 192M648 220L1091 384"/>
+  </g>
+  <g opacity=".75">
+    <use xlink:href="#plus" x="684" y="132"/><use xlink:href="#plus" x="1212" y="252"/>
+    <use xlink:href="#plus" x="756" y="324"/><use xlink:href="#plus" x="1140" y="36"/>
+  </g>
+  <g transform="translate(798 80) scale(.9) skewY(-12)" stroke-linejoin="round" stroke-width="1.5" stroke="url(#edge)" fill="#102744">
+    <use xlink:href="#k" x="171" y="104.5" opacity="0.160"/>
+    <use xlink:href="#k" x="162" y="99" opacity="0.205"/>
+    <use xlink:href="#k" x="153" y="93.5" opacity="0.250"/>
+    <use xlink:href="#k" x="144" y="88" opacity="0.295"/>
+    <use xlink:href="#k" x="135" y="82.5" opacity="0.340"/>
+    <use xlink:href="#k" x="126" y="77" opacity="0.385"/>
+    <use xlink:href="#k" x="117" y="71.5" opacity="0.430"/>
+    <use xlink:href="#k" x="108" y="66" opacity="0.475"/>
+    <use xlink:href="#k" x="99" y="60.5" opacity="0.520"/>
+    <use xlink:href="#k" x="90" y="55" opacity="0.565"/>
+    <use xlink:href="#k" x="81" y="49.5" opacity="0.610"/>
+    <use xlink:href="#k" x="72" y="44" opacity="0.655"/>
+    <use xlink:href="#k" x="63" y="38.5" opacity="0.700"/>
+    <use xlink:href="#k" x="54" y="33" opacity="0.745"/>
+    <use xlink:href="#k" x="45" y="27.5" opacity="0.790"/>
+    <use xlink:href="#k" x="36" y="22" opacity="0.835"/>
+    <use xlink:href="#k" x="27" y="16.5" opacity="0.880"/>
+    <use xlink:href="#k" x="18" y="11" opacity="0.925"/>
+    <use xlink:href="#k" x="9" y="5.5" opacity="0.970"/>
+    <use xlink:href="#k" fill="url(#glass)" stroke="#d0fff2" stroke-width="2"/>
+  </g>
+  <g transform="translate(83 107) scale(1.09)" fill="#f7f9fe" fill-rule="evenodd">
+    <path d="M0 0H22V47L64 0H92L51 45L94 104H67L36 61L22 76V104H0Z"/>
+    <path d="M97 29H117V39C122 31 130 27 141 27C152 27 160 32 164 41C170 32 179 27 191 27C208 27 218 38 218 57V104H197V61Q197 45 184 45Q168 45 168 64V104H147V61Q147 45 134 45Q118 45 118 64V104H97Z"/>
+    <path id="o" d="M265 27C288 27 304 43 304 66.5S288 106 265 106S226 90 226 66.5S242 27 265 27ZM265 45C254 45 247 53 247 66.5S254 88 265 88S283 80 283 66.5S276 45 265 45Z"/>
+    <path d="M367 0H388V104H368V94Q360 106 344 106C324 106 310 90 310 66.5S324 27 344 27Q359 27 367 38ZM350 45C338 45 331 54 331 66.5S338 88 350 88S368 79 368 66.5S362 45 350 45Z"/>
+    <path d="M471 72H417C418 84 425 90 436 90Q448 90 452 81H471Q465 106 436 106C411 106 396 91 396 67C396 43 412 27 435 27C460 27 473 45 471 72ZM417 59H451Q449 43 435 43Q420 43 417 59Z"/>
+  </g>
+  <g transform="translate(85 263)" fill="#85f8d4">
+    <path d="M0 12L12-12H20L8 12ZM14 12L26-12H34L22 12ZM28 12L40-12H48L36 12Z"/>
+    <text x="70" y="8" font-family="Menlo,Consolas,monospace" font-weight="bold" font-size="23" letter-spacing="2.8" fill="#bac9da">CODEX DESKTOP SKILL</text>
+  </g>
+</svg>
